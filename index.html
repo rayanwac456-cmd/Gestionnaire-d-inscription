@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestionnaire d'inscription</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <nav>
+        <h2>📅 Gestionnaire d'inscription</h2>
+        <div class="links">
+            <a href="#">Accueil</a>
+            <a href="#activites">Activités</a>
+            <a href="#liste">Inscriptions</a>
+            <a href="#">À propos</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Inscrivez-vous à nos activités !</h1>
+            <p>Découvrez nos événements et inscrivez-vous facilement.</p>
+        </div>
+    </section>
+
+    <main>
+        <section class="top" id="activites">
+            <div class="activities">
+                <h3>⭐ Nos Activités</h3>
+                <div class="cards">
+                    <div class="card">
+                        🎬
+                        <h4>Festival du Film</h4>
+                        <small>12 Janvier 2026</small>
+                    </div>
+                    <div class="card selected">
+                        🏆
+                        <h4>Tournoi de Jeu</h4>
+                        <small>15 Janvier 2026</small>
+                    </div>
+                    <div class="card">
+                        🎵
+                        <h4>Concert Live</h4>
+                        <small>20 Janvier 2026</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="resume">
+                <h3>▣ Résumé</h3>
+                <div class="number">
+                    👥 <strong id="total">0</strong>
+                </div>
+                <p>Inscription(s) au total</p>
+            </div>
+        </section>
+
+        <section class="middle">
+            <div class="form-box" id="formulaire">
+                <h3>✏️ Formulaire d'inscription</h3>
+                <form id="form">
+                    <label for="name">Nom complet :</label>
+                    <input type="text" id="name" placeholder="Votre nom complet" required>
+
+                    <label for="age">Âge :</label>
+                    <input type="number" id="age" min="5" max="100" placeholder="Votre âge" required>
+
+                    <label for="activity">Activité :</label>
+                    <select id="activity" required>
+                        <option value="">Choisir une activité...</option>
+                        <option>Festival du Film</option>
+                        <option>Tournoi de Jeu</option>
+                        <option>Concert Live</option>
+                    </select>
+
+                    <button type="submit">✓ S'inscrire</button>
+                    <p id="message" aria-live="polite"></p>
+                </form>
+            </div>
+
+            <div class="search-box">
+                <h3>🔍 Rechercher un participant</h3>
+                <input type="search" id="search" placeholder="Rechercher un nom...">
+                <p>Entrez le nom d'un participant pour retrouver son inscription.</p>
+            </div>
+        </section>
+
+        <section class="table-box" id="liste">
+            <h3>☰ Liste des inscriptions</h3>
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Nom</th>
+                            <th>Âge</th>
+                            <th>Activité</th>
+                            <th>Date d'inscription</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="list"></tbody>
+                </table>
+            </div>
+            <p id="empty">Aucune inscription pour le moment.</p>
+        </section>
+    </main>
+    <footer>Gestionnaire d'inscription · HTML / CSS / JavaScript</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
